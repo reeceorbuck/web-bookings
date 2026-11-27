@@ -112,7 +112,7 @@ export async function SlotPicker(
   const values = pickerValues();
   const { signal, styled, SignalRoot } = await tiny.imports(
     pickerStyles,
-    pickerSignals.withInputs(undefined, pickerSeedValues(values)),
+    pickerSignals.withSeed(pickerSeedValues(values)),
   );
   const { component } = await tiny.imports(DialogSignalComponent);
   const confirmation = component.instance();

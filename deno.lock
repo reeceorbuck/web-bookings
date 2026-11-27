@@ -1,19 +1,20 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^4.13.17": "4.13.17",
-    "jsr:@tinytools/hono-tools@0.1.50": "0.1.50",
+    "jsr:@hono/hono@^4.13.18": "4.13.22",
+    "jsr:@hono/hono@^4.13.22": "4.13.22",
+    "jsr:@tinytools/hono-tools@0.1.53": "0.1.53",
     "npm:esbuild-wasm@~0.28.2": "0.28.2",
     "npm:esbuild@~0.28.2": "0.28.2"
   },
   "jsr": {
-    "@hono/hono@4.13.17": {
-      "integrity": "4173fc88f11d5069a97aa9e948210bfd332646072b973fa989f3d4d6f542e62d"
+    "@hono/hono@4.13.22": {
+      "integrity": "35aac769e059f9be475405071515ac0ba0533ae0b95088655c623a1febd49185"
     },
-    "@tinytools/hono-tools@0.1.50": {
-      "integrity": "8778535350ff62d246a71c46ea4eb4a85a051dbfa5c517fcc68dea25156a1a31",
+    "@tinytools/hono-tools@0.1.53": {
+      "integrity": "69135dc9315a493579a67fe53890bf71b96fad09d6aa9cb286706a623b9ddd17",
       "dependencies": [
-        "jsr:@hono/hono",
+        "jsr:@hono/hono@^4.13.18",
         "jsr:@tinytools/hono-tools",
         "npm:esbuild",
         "npm:esbuild-wasm"
@@ -191,8 +192,8 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hono/hono@^4.13.17",
-      "jsr:@tinytools/hono-tools@0.1.50"
+      "jsr:@hono/hono@^4.13.22",
+      "jsr:@tinytools/hono-tools@0.1.53"
     ]
   }
 }

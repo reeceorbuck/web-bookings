@@ -174,7 +174,7 @@ export const pickerSignals = new tiny.Signals(
 
 /**
  * What a picker's instance starts from, given these values: for its root's
- * `tt-seed`, and for `pickerSignals.withInputs()` so the server renders its
+ * `tt-seed`, and for `pickerSignals.withSeed()` so the server renders its
  * first text from the same values.
  */
 export const pickerSeedValues = (values: PickerValues) => ({

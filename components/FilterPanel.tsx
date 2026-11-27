@@ -383,7 +383,7 @@ export async function FilterPanel(
   const { fn, signal, styled } = await tiny.imports(
     filterStyles,
     filterHandlers,
-    pickerSignals.withInputs(undefined, pickerSeedValues(values)),
+    pickerSignals.withSeed(pickerSeedValues(values)),
     signalTools,
   );
   const firstDay = defaultEarliest();
