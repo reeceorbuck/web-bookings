@@ -1,5 +1,5 @@
 import { css, optimized } from "tinytools";
-import { DialogSignalComponent } from "tinytools/library";
+import { DialogComponents } from "tinytools/library";
 import type { BookingSlot } from "../onlineBookings.ts";
 import { Button } from "./Button.tsx";
 import { FilterPanel } from "./FilterPanel.tsx";
@@ -114,7 +114,7 @@ export async function SlotPicker(
     pickerStyles,
     pickerSignals.withSeed(pickerSeedValues(values)),
   );
-  const { component } = await tiny.imports(DialogSignalComponent);
+  const { component } = await tiny.imports(DialogComponents);
   const confirmation = component.instance();
 
   return (

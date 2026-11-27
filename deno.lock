@@ -1,9 +1,8 @@
 {
   "version": "5",
   "specifiers": {
-    "jsr:@hono/hono@^4.13.18": "4.13.22",
     "jsr:@hono/hono@^4.13.22": "4.13.22",
-    "jsr:@tinytools/hono-tools@0.1.53": "0.1.53",
+    "jsr:@tinytools/hono-tools@0.1.54": "0.1.54",
     "npm:esbuild-wasm@~0.28.2": "0.28.2",
     "npm:esbuild@~0.28.2": "0.28.2"
   },
@@ -11,10 +10,10 @@
     "@hono/hono@4.13.22": {
       "integrity": "35aac769e059f9be475405071515ac0ba0533ae0b95088655c623a1febd49185"
     },
-    "@tinytools/hono-tools@0.1.53": {
-      "integrity": "69135dc9315a493579a67fe53890bf71b96fad09d6aa9cb286706a623b9ddd17",
+    "@tinytools/hono-tools@0.1.54": {
+      "integrity": "804a2821da51a6994d1d24e6bd5e93430202bacb665aeb2b4f49375ed2cd492c",
       "dependencies": [
-        "jsr:@hono/hono@^4.13.18",
+        "jsr:@hono/hono",
         "jsr:@tinytools/hono-tools",
         "npm:esbuild",
         "npm:esbuild-wasm"
@@ -193,7 +192,7 @@
   "workspace": {
     "dependencies": [
       "jsr:@hono/hono@^4.13.22",
-      "jsr:@tinytools/hono-tools@0.1.53"
+      "jsr:@tinytools/hono-tools@0.1.54"
     ]
   }
 }
